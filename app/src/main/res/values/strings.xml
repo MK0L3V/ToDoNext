@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ToDoNext</string>
+
+    <string name="main_title">Моите задачи</string>
+    <string name="add_task">Нова задача</string>
+    <string name="empty_title">Все още няма задачи</string>
+    <string name="empty_subtitle">Докосни „Нова задача“, за да добавиш първата.</string>
+
+    <string name="new_task_title">Нова задача</string>
+    <string name="edit_task_title">Редактиране</string>
+    <string name="hint_title">Заглавие</string>
+    <string name="hint_description">Описание (по избор)</string>
+    <string name="save">Запази</string>
+    <string name="error_title_required">Въведи заглавие</string>
+    <string name="saved">Задачата е запазена</string>
+    <string name="updated">Задачата е обновена</string>
+
+    <string name="details_title">Задача</string>
+    <string name="no_description">Без описание</string>
+    <string name="action_edit">Редактирай</string>
+    <string name="action_delete">Изтрий</string>
+    <string name="action_share">Сподели</string>
+
+    <string name="delete_dialog_title">Изтриване на задачата?</string>
+    <string name="delete_dialog_message">Това действие не може да бъде отменено.</string>
+    <string name="cancel">Отказ</string>
+    <string name="deleted">Задачата е изтрита</string>
+
+    <string name="share_via">Сподели чрез</string>
+    <string name="share_template">Задача: %1$s\n\n%2$s</string>
+
+    <string name="nav_back">Назад</string>
+</resources>
